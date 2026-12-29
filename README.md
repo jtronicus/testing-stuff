@@ -1,2 +1,1 @@
-
-Conflicting edit test
+Adding more text here
